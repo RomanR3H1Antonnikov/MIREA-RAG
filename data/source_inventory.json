@@ -1,0 +1,476 @@
+{
+  "created_at": "2026-11-28T10:59:32.206654+00:00",
+  "source_count": 37,
+  "reviewed_count": 0,
+  "errors": [],
+  "sources": [
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/signup/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 2,
+          "answer_sha256": "348de30d5d162ccc3173164b4d22556f7ced097be93ef60de41bfca9cb6db42e"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/contacts/pk-address-hours/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 3,
+          "answer_sha256": "7615157d812f19f3d4475b645383493f0842a6009d5d6d16482cda5657147b33"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/minimum-scores-ivt/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 4,
+          "answer_sha256": "91d3fde0a7691b0a3e3859eb0075e806c7c904ec19d80b19e9183b0bc53fddfd"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/contacts/first-year-campus/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 5,
+          "answer_sha256": "0346c8d98b8465ff5771e229441c97ff4cf448afeb9a01033ee77feab057fed4"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/study-support/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 6,
+          "answer_sha256": "552e2894f1d6627bbbb0a0ed2bcd450ba494388164e90276d239a279cbc37363"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 7,
+          "answer_sha256": "ea35d635fda4c9ccb6305fdf07001463a53da89cf923e9399445a6c071d55d2b"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/all-methods/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 8,
+          "answer_sha256": "b549936cb1607861568bb4e6652b68e70f4709829b924ec2d21667779dc51918"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/campus-dining/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v1.csv",
+          "line": 9,
+          "answer_sha256": "5c92b25785b6dbc8f0ed725bb79fc0882a2134f7451ae798705f69ea7ece1381"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/education/college/about-college/target-page/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v2.csv",
+          "line": 2,
+          "answer_sha256": "a295f02e9b3964f3beb3477a32def57a39ea738764e5a45cf44f88341e9c13b6"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/room-types/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v2.csv",
+          "line": 3,
+          "answer_sha256": "dad4866e2f5b9563ef96670e395b2a2f152d383c3f5ff105026c83bea7266938"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties-v2/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v2.csv",
+          "line": 4,
+          "answer_sha256": "a11228c7156757c31bbff3ab9e49009b6975bac22fe4d83fa8aed66902ca88de"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/nostrifikaciya/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v3.csv",
+          "line": 2,
+          "answer_sha256": "9953e05d26768f951cc3b27a2ca2508f37660482adf0a63dcd9bbbd5437867fb"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/priority-settlement/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v3.csv",
+          "line": 3,
+          "answer_sha256": "f0123a84ca5a123af8a8919ca74924563ea6f5a1a438e645cb429998915f4b70"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/minimum-scores-ivt-triple/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v3.csv",
+          "line": 4,
+          "answer_sha256": "2e1e1f094e635eee2463b6139cdca3a068856ccaf84d6297c08ca57aff6b5efe"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/eviction-grounds/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v4.csv",
+          "line": 2,
+          "answer_sha256": "081992d72cc2b77c0df2dc345ad8695f96c278db687a6fdb08c94c2b48920ce2"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://altair.mirea.ru/about/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v4.csv",
+          "line": 3,
+          "answer_sha256": "59f2df1a0e5677f22610c9b464ee00b7f3369d123234eecdda6f8e5b2897d70f"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/perevod-vosstanovlenie/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v4.csv",
+          "line": 4,
+          "answer_sha256": "46b77662d9eee647f7326b790cffaaaeccb15e64c0b65d3d98118fa75d016bde"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/education/stipendii/vidy-stipendiy/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v4.csv",
+          "line": 5,
+          "answer_sha256": "2c83e8fc863f1d77b75d3228182f1b8e386096d8a1ff0283b6e3d817889dd2ac"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/trebovaniya-polnyy/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v5.csv",
+          "line": 2,
+          "answer_sha256": "a8411cd8baf84090967bc91adb88d6f111e5bc9de88345856ebd6a8f133d1239"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/mpes/skidka-dokumenty-full/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v5.csv",
+          "line": 3,
+          "answer_sha256": "350ced46007aa9853054aa0f213c97a9dcdc1b0f5c4faf4e1ac7218cc440f1df"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy-5-napravleniy/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v5.csv",
+          "line": 4,
+          "answer_sha256": "0b9d3624abf035f11cfdc010445e49663fd317b54d2e6a125e7c14eee55b325d"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/predostavlenie-mest/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v6.csv",
+          "line": 2,
+          "answer_sha256": "5ead2a7cfc7735278cb0151aa409479f42db5ae84db19066c4530e0c9b701afc"
+        },
+        {
+          "file": "data\\external\\qa_delta_v7.csv",
+          "line": 2,
+          "answer_sha256": "67869869729f3a1a671f8782deade3049ee0b698f88d54d64cec365dde2d14cd"
+        },
+        {
+          "file": "data\\external\\qa_delta_v7.csv",
+          "line": 3,
+          "answer_sha256": "820924a73542eda7641f142f6c2f17065fa360acab7ceae93498ee2f2ab2239f"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/amenities/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v6.csv",
+          "line": 3,
+          "answer_sha256": "e64e7a6514a7401046a90d1ec18d1f8cd12c37ccbc6d367829d8641c26e381ac"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/dokumenty-snils/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v6.csv",
+          "line": 4,
+          "answer_sha256": "455540a804c3e190f8fd712d5404a069dace8d8356e984dcb591c76fa1187566"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/matkapital/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v6.csv",
+          "line": 5,
+          "answer_sha256": "54e591e540823923d33a7b8771053cc0907e5d849d463aa9f62b0c780386066e"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v6.csv",
+          "line": 6,
+          "answer_sha256": "e72515b817afe784f168608d2a19e80d9ccbc4729a933f5a5bbd575dc153759e"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://priem.mirea.ru/celevoe-obuchenie/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v7.csv",
+          "line": 4,
+          "answer_sha256": "a6e77326d9155a8e1b3840cc7d3f2a4a2a85d14e42c34357e8e4134338d843eb"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/",
+      "inputs": [
+        {
+          "file": "data\\external\\qa_delta_v7.csv",
+          "line": 5,
+          "answer_sha256": "7e13780657f8195cdada483839eb43e4a7794c5a6fe67bde588cef789382dfbb"
+        }
+      ],
+      "archived_at": [],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/obshchezhitiya/",
+      "inputs": [
+        {
+          "file": "data/raw_html/obshchezhitiya.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260212152621"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/stolovye-bufety/",
+      "inputs": [
+        {
+          "file": "data/raw_html/stolovye_bufety.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260206062750"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/ads/o-nachale-uchebnogo-goda-dlya-pervokursnikov-rtu-mirea/",
+      "inputs": [
+        {
+          "file": "data/raw_html/start_uchebnogo_goda_pervokursniki.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20250905210130"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/ads/postuplenie-v-voennyy-uchebnyy-tsentr-pri-rtu-mirea-otvety-na-voprosy-i-kontaktnaya-informatsiya/",
+      "inputs": [
+        {
+          "file": "data/raw_html/voenniy_uchebniy_tsentr.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20250401150355"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/medpunkty/",
+      "inputs": [
+        {
+          "file": "data/raw_html/medpunkty.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260207195221"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/",
+      "inputs": [
+        {
+          "file": "data/raw_html/nauchno_tekhnicheskaya_biblioteka.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260201050619"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/social-security/",
+      "inputs": [
+        {
+          "file": "data/raw_html/social_security.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260212164608"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/",
+      "inputs": [
+        {
+          "file": "data/raw_html/for_persons_with_disabilities.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260212164723"
+      ],
+      "review_status": "not_reviewed"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/kampusy-rtu-mirea/",
+      "inputs": [
+        {
+          "file": "data/raw_html/kampusy.html",
+          "kind": "archived_page"
+        }
+      ],
+      "archived_at": [
+        "20260201050728"
+      ],
+      "review_status": "not_reviewed"
+    }
+  ],
+  "limitations": [
+    "HTTPS URLs and archived timestamps are provenance, not factual verification.",
+    "No source is marked current/reviewed without comparison against its accessible primary text.",
+    "This inventory covers delta CSVs and the HTML manifest, not the unlicensed fallback QA corpus."
+  ]
+}

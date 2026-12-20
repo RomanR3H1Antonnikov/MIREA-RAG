@@ -1,0 +1,299 @@
+{
+  "scope": "Access audit only, not editorial verification",
+  "sources": [
+    {
+      "url": "https://altair.mirea.ru/about/",
+      "checked_at_utc": "2026-11-29T23:23:32.552585+00:00",
+      "review_status": "not_reviewed",
+      "error_type": "ConnectError"
+    },
+    {
+      "url": "https://priem.mirea.ru/celevoe-obuchenie/",
+      "checked_at_utc": "2026-11-29T23:23:34.063629+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/celevoe-obuchenie/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://priem.mirea.ru/dokumenty-snils/",
+      "checked_at_utc": "2026-11-29T23:23:33.334451+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/dokumenty-snils/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://priem.mirea.ru/minimum-scores-ivt-triple/",
+      "checked_at_utc": "2026-11-29T23:23:32.456426+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/minimum-scores-ivt-triple/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://priem.mirea.ru/minimum-scores-ivt/",
+      "checked_at_utc": "2026-11-29T23:23:31.446375+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/minimum-scores-ivt/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy-5-napravleniy/",
+      "checked_at_utc": "2026-11-29T23:23:33.056705+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy-5-napravleniy/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy/",
+      "checked_at_utc": "2026-11-29T23:23:33.452811+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 404,
+      "final_url": "https://priem.mirea.ru/pravila-podachi/5-organizaciy/",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.mirea.ru/about/campus-dining/",
+      "checked_at_utc": "2026-11-29T23:23:31.854207+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/campus-dining/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/amenities/",
+      "checked_at_utc": "2026-11-29T23:23:33.256443+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/hostel/amenities/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/eviction-grounds/",
+      "checked_at_utc": "2026-11-29T23:23:32.538510+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/hostel/eviction-grounds/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/predostavlenie-mest/",
+      "checked_at_utc": "2026-11-29T23:23:33.151482+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/hostel/predostavlenie-mest/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/priority-settlement/",
+      "checked_at_utc": "2026-11-29T23:23:32.355525+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/hostel/priority-settlement/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/hostel/room-types/",
+      "checked_at_utc": "2026-11-29T23:23:32.053450+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/hostel/room-types/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/",
+      "checked_at_utc": "2026-11-29T23:23:34.939051+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/study-support/",
+      "checked_at_utc": "2026-11-29T23:23:31.556424+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/for-persons-with-disabilities/study-support/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/kampusy-rtu-mirea/",
+      "checked_at_utc": "2026-11-29T23:23:35.038430+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/kampusy-rtu-mirea/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/medpunkty/",
+      "checked_at_utc": "2026-11-29T23:23:34.754927+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/medpunkty/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/",
+      "checked_at_utc": "2026-11-29T23:23:34.830252+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/signup/",
+      "checked_at_utc": "2026-11-29T23:23:31.437301+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/nauchno-tekhnicheskaya-biblioteka/signup/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/obshchezhitiya/",
+      "checked_at_utc": "2026-11-29T23:23:34.346127+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/obshchezhitiya/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/infrastructure/stolovye-bufety/",
+      "checked_at_utc": "2026-11-29T23:23:34.440998+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/infrastructure/stolovye-bufety/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/mpes/skidka-dokumenty-full/",
+      "checked_at_utc": "2026-11-29T23:23:32.956275+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/mpes/skidka-dokumenty-full/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/social-security/",
+      "checked_at_utc": "2026-11-29T23:23:34.840791+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/social-security/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/",
+      "checked_at_utc": "2026-11-29T23:23:34.322266+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/all-methods/",
+      "checked_at_utc": "2026-11-29T23:23:31.757843+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/all-methods/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties-v2/",
+      "checked_at_utc": "2026-11-29T23:23:32.155539+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties-v2/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties/",
+      "checked_at_utc": "2026-11-29T23:23:31.656035+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/difficulties/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/matkapital/",
+      "checked_at_utc": "2026-11-29T23:23:33.355535+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/about/the-structure-of-the-university/administrative-structural-unit/management-of-paid-educational-services/matkapital/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/ads/o-nachale-uchebnogo-goda-dlya-pervokursnikov-rtu-mirea/",
+      "checked_at_utc": "2026-11-29T23:23:34.535226+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/ads/o-nachale-uchebnogo-goda-dlya-pervokursnikov-rtu-mirea/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/ads/postuplenie-v-voennyy-uchebnyy-tsentr-pri-rtu-mirea-otvety-na-voprosy-i-kontaktnaya-informatsiya/",
+      "checked_at_utc": "2026-11-29T23:23:34.635139+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/ads/postuplenie-v-voennyy-uchebnyy-tsentr-pri-rtu-mirea-otvety-na-voprosy-i-kontaktnaya-informatsiya/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/contacts/first-year-campus/",
+      "checked_at_utc": "2026-11-29T23:23:31.446375+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/contacts/first-year-campus/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/contacts/pk-address-hours/",
+      "checked_at_utc": "2026-11-29T23:23:31.445376+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/contacts/pk-address-hours/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/education/college/about-college/target-page/",
+      "checked_at_utc": "2026-11-29T23:23:31.954368+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/education/college/about-college/target-page/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/nostrifikaciya/",
+      "checked_at_utc": "2026-11-29T23:23:32.259045+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/nostrifikaciya/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/trebovaniya-polnyy/",
+      "checked_at_utc": "2026-11-29T23:23:32.853047+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/education/priem/inostrannye-grazhdane/trebovaniya-polnyy/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/education/priem/perevod-vosstanovlenie/",
+      "checked_at_utc": "2026-11-29T23:23:32.652252+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/education/priem/perevod-vosstanovlenie/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    {
+      "url": "https://www.mirea.ru/education/stipendii/vidy-stipendiy/",
+      "checked_at_utc": "2026-11-29T23:23:32.764877+00:00",
+      "review_status": "not_reviewed",
+      "http_status": 403,
+      "final_url": "https://www.mirea.ru/education/stipendii/vidy-stipendiy/",
+      "content_type": "text/html; charset=iso-8859-1"
+    }
+  ]
+}

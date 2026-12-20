@@ -1,0 +1,428 @@
+{
+  "date": "2026-11-30",
+  "dataset_role": "development_diagnostic_synthetic",
+  "before": {
+    "scope": "Synthetic development retrieval set; no LLM, no embeddings; not independent evaluation or factual answer accuracy",
+    "fixture_sha256": "9e2bb2fda743cfb8fcecdf372945c7bef4c761b4cab027cba591fa42939c5105",
+    "metrics": {
+      "strict": {
+        "positive_cases": 20,
+        "top1_hits": 8,
+        "recall_at_5_hits": 8,
+        "negative_cases": 4,
+        "negative_rejections": 4
+      },
+      "current": {
+        "positive_cases": 20,
+        "top1_hits": 8,
+        "recall_at_5_hits": 8,
+        "negative_cases": 4,
+        "negative_rejections": 4
+      }
+    },
+    "cases": [
+      {
+        "question": "Учебная выплата",
+        "expected": "grant",
+        "strict": [
+          "grant"
+        ],
+        "current": [
+          "grant"
+        ]
+      },
+      {
+        "question": "Учебная выплата: могу ли я подать заявление?",
+        "expected": "grant",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Подскажите пожалуйста, как оформить учебную выплату?",
+        "expected": "grant",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Какие сроки подачи заявления на учебную выплату?",
+        "expected": "grant",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Общежитие",
+        "expected": "dorm",
+        "strict": [
+          "dorm"
+        ],
+        "current": [
+          "dorm"
+        ]
+      },
+      {
+        "question": "Хочу получить общежитие, куда обращаться?",
+        "expected": "dorm",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Подскажите, где подают заявление на общежитие?",
+        "expected": "dorm",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Оплата обучения",
+        "expected": "pay",
+        "strict": [
+          "pay"
+        ],
+        "current": [
+          "pay"
+        ]
+      },
+      {
+        "question": "Как мне оформить рассрочку оплаты обучения?",
+        "expected": "pay",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Подскажите, кто оформляет рассрочку оплаты обучения?",
+        "expected": "pay",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Книги библиотеки",
+        "expected": "library",
+        "strict": [
+          "library"
+        ],
+        "current": [
+          "library"
+        ]
+      },
+      {
+        "question": "Как мне продлить книги библиотеки?",
+        "expected": "library",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Справка об обучении",
+        "expected": "certificate",
+        "strict": [
+          "certificate"
+        ],
+        "current": [
+          "certificate"
+        ]
+      },
+      {
+        "question": "Как мне заказать справку об обучении?",
+        "expected": "certificate",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Перевод на другое направление",
+        "expected": "transfer",
+        "strict": [
+          "transfer"
+        ],
+        "current": [
+          "transfer"
+        ]
+      },
+      {
+        "question": "Хочу перевод на другое направление, что нужно?",
+        "expected": "transfer",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Академический отпуск",
+        "expected": "leave",
+        "strict": [
+          "leave"
+        ],
+        "current": [
+          "leave"
+        ]
+      },
+      {
+        "question": "Как мне оформить академический отпуск?",
+        "expected": "leave",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Спортивные секции плавание",
+        "expected": "sports",
+        "strict": [
+          "sports"
+        ],
+        "current": [
+          "sports"
+        ]
+      },
+      {
+        "question": "Хочу записаться в спортивные секции на плавание",
+        "expected": "sports",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Марсианская экспедиция",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Курс криптовалют сегодня",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Погода завтра",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Билеты на самолёт",
+        "expected": null,
+        "strict": [],
+        "current": []
+      }
+    ]
+  },
+  "after": {
+    "scope": "Synthetic development retrieval set; no LLM, no embeddings; not independent evaluation or factual answer accuracy",
+    "fixture_sha256": "9e2bb2fda743cfb8fcecdf372945c7bef4c761b4cab027cba591fa42939c5105",
+    "metrics": {
+      "strict": {
+        "positive_cases": 20,
+        "top1_hits": 8,
+        "recall_at_5_hits": 8,
+        "negative_cases": 4,
+        "negative_rejections": 4
+      },
+      "current": {
+        "positive_cases": 20,
+        "top1_hits": 18,
+        "recall_at_5_hits": 18,
+        "negative_cases": 4,
+        "negative_rejections": 4
+      }
+    },
+    "cases": [
+      {
+        "question": "Учебная выплата",
+        "expected": "grant",
+        "strict": [
+          "grant"
+        ],
+        "current": [
+          "grant"
+        ]
+      },
+      {
+        "question": "Учебная выплата: могу ли я подать заявление?",
+        "expected": "grant",
+        "strict": [],
+        "current": [
+          "grant",
+          "leave",
+          "dorm",
+          "pay"
+        ]
+      },
+      {
+        "question": "Подскажите пожалуйста, как оформить учебную выплату?",
+        "expected": "grant",
+        "strict": [],
+        "current": [
+          "grant"
+        ]
+      },
+      {
+        "question": "Какие сроки подачи заявления на учебную выплату?",
+        "expected": "grant",
+        "strict": [],
+        "current": [
+          "grant"
+        ]
+      },
+      {
+        "question": "Общежитие",
+        "expected": "dorm",
+        "strict": [
+          "dorm"
+        ],
+        "current": [
+          "dorm"
+        ]
+      },
+      {
+        "question": "Хочу получить общежитие, куда обращаться?",
+        "expected": "dorm",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Подскажите, где подают заявление на общежитие?",
+        "expected": "dorm",
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Оплата обучения",
+        "expected": "pay",
+        "strict": [
+          "pay"
+        ],
+        "current": [
+          "pay"
+        ]
+      },
+      {
+        "question": "Как мне оформить рассрочку оплаты обучения?",
+        "expected": "pay",
+        "strict": [],
+        "current": [
+          "pay"
+        ]
+      },
+      {
+        "question": "Подскажите, кто оформляет рассрочку оплаты обучения?",
+        "expected": "pay",
+        "strict": [],
+        "current": [
+          "pay"
+        ]
+      },
+      {
+        "question": "Книги библиотеки",
+        "expected": "library",
+        "strict": [
+          "library"
+        ],
+        "current": [
+          "library"
+        ]
+      },
+      {
+        "question": "Как мне продлить книги библиотеки?",
+        "expected": "library",
+        "strict": [],
+        "current": [
+          "library"
+        ]
+      },
+      {
+        "question": "Справка об обучении",
+        "expected": "certificate",
+        "strict": [
+          "certificate"
+        ],
+        "current": [
+          "certificate"
+        ]
+      },
+      {
+        "question": "Как мне заказать справку об обучении?",
+        "expected": "certificate",
+        "strict": [],
+        "current": [
+          "certificate"
+        ]
+      },
+      {
+        "question": "Перевод на другое направление",
+        "expected": "transfer",
+        "strict": [
+          "transfer"
+        ],
+        "current": [
+          "transfer"
+        ]
+      },
+      {
+        "question": "Хочу перевод на другое направление, что нужно?",
+        "expected": "transfer",
+        "strict": [],
+        "current": [
+          "transfer"
+        ]
+      },
+      {
+        "question": "Академический отпуск",
+        "expected": "leave",
+        "strict": [
+          "leave"
+        ],
+        "current": [
+          "leave"
+        ]
+      },
+      {
+        "question": "Как мне оформить академический отпуск?",
+        "expected": "leave",
+        "strict": [],
+        "current": [
+          "leave"
+        ]
+      },
+      {
+        "question": "Спортивные секции плавание",
+        "expected": "sports",
+        "strict": [
+          "sports"
+        ],
+        "current": [
+          "sports"
+        ]
+      },
+      {
+        "question": "Хочу записаться в спортивные секции на плавание",
+        "expected": "sports",
+        "strict": [],
+        "current": [
+          "sports"
+        ]
+      },
+      {
+        "question": "Марсианская экспедиция",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Курс криптовалют сегодня",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Погода завтра",
+        "expected": null,
+        "strict": [],
+        "current": []
+      },
+      {
+        "question": "Билеты на самолёт",
+        "expected": null,
+        "strict": [],
+        "current": []
+      }
+    ]
+  },
+  "source_hashes": {
+    "src\\infrastructure\\storage\\postgres\\fulltext_repository.py": "c40064f1f6773925e35bd7a3ebc8a7fed470ec4fc8d4f9610da05d3f19eeb7c0",
+    "src\\infrastructure\\llm\\prompt_templates.py": "e99468065a882ef80032e3c38e3dc4170b6ae3bd1f4ff1f87ea3e7ec10e6bd54",
+    "src\\application\\document_analysis.py": "05dd6d38cc535ce77d1b1492e05ec00c53f5cc7de613fac74b67ce14300c1c1b"
+  }
+}

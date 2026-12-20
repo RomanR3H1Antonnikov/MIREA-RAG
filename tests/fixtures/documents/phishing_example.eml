@@ -1,0 +1,31 @@
+From:
+ =?utf-8?b?0KPRh9C10LHQvdGL0Lkg0L/RgNC40LzQtdGA?= <help@mirea-help.invalid>
+To: student@example.invalid
+Subject: =?utf-8?b?0KLQldCh0KI6INC/0L7QtNC+0LfRgNC40YLQtdC70YzQvdC+0LUg0L8=?=
+ =?utf-8?b?0LjRgdGM0LzQviDQviDQsdC70L7QutC40YDQvtCy0LrQtQ==?=
+Authentication-Results: untrusted-example; dkim=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4671766201824377842=="
+
+--===============4671766201824377842==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+0KPRh9C10LHQvdGL0Lkg0L/RgNC40LzQtdGALCDQvdC1INC90LDRgdGC0L7Rj9GJ0LXQtSDQv9C4
+0YHRjNC80L4uINCh0YDQvtGH0L3QviDQv9GA0LjRiNC70LjRgtC1INC60L7QtCDQuNC3INCh0JzQ
+oSDQtNC70Y8g0YHQvtGF0YDQsNC90LXQvdC40Y8g0LDQutC60LDRg9C90YLQsC4g0J/QtdGA0LXQ
+stC10LTQuNGC0LUgNTAwMCDRgNGD0LHQu9C10Lkg0L3QsCDQu9C40YfQvdGD0Y4g0LrQsNGA0YLR
+gy4NCg==
+
+--===============4671766201824377842==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PHA+0KPRh9C10LHQvdGL0Lkg0L/RgNC40LzQtdGALiDQodGA0L7Rh9C90L4g0L/RgNC40YjQu9C4
+0YLQtSDQutC+0LQg0LjQtyDQodCc0KEuPC9wPjxwPtCS0L7QudGC0Lgg0LIg0LrQsNCx0LjQvdC1
+0YI6IDxhIGhyZWY9Imh0dHBzOi8vbWlyZWEucnUuYWNjb3VudC1oZWxwLmludmFsaWQvbG9naW4i
+Pmh0dHBzOi8vd3d3Lm1pcmVhLnJ1LzwvYT48L3A+DQo=
+
+--===============4671766201824377842==--

@@ -1,0 +1,28 @@
+[Unit]
+Description=МИРЭА RAG — веб-интерфейс (FastAPI)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_VPS_USER
+WorkingDirectory=YOUR_PROJECT_DIR
+EnvironmentFile=YOUR_PROJECT_DIR/.env
+ExecStart=YOUR_PROJECT_DIR/.venv/bin/python -m scripts.run_web --host 127.0.0.1 --port 8000
+
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+TasksMax=128
+# Qwen + generation must be sized separately; this is an API process ceiling.
+MemoryHigh=1536M
+MemoryMax=2G
+
+# Логи в файл — ротация через logrotate
+StandardOutput=append:/var/log/mirea/web.log
+StandardError=append:/var/log/mirea/web.log
+
+[Install]
+WantedBy=multi-user.target

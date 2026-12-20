@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Разбор документа — НейроГид</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="chat.js?v=4" defer></script>
+  <script src="documents.js?v=4" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">НейроГид<span class="brand-tag">Справочная студента</span></a>
+    <nav aria-label="Основная навигация"><a href="/">Справочная</a><a href="/documents.html" aria-current="page">Разбор документа</a><a href="/tickets.html">Мои обращения</a></nav>
+  </header>
+  <main class="page-content document-page">
+    <p class="breadcrumb">Письма, уведомления и приказы</p>
+    <h1>Разобрать документ</h1>
+    <p class="lead">Посмотрите, о чём говорится в документе, какие действия можно уточнить и есть ли подозрительные признаки.</p>
+    <p class="notice">Разбор не подтверждает подлинность отправителя, подписи или приказа. Ссылки из файла не открываются, сообщения не отправляются.</p>
+    <form id="document-form">
+      <div class="tab-nav" aria-label="Способ загрузки"><button type="button" data-input-mode="file" class="active" aria-pressed="true">Загрузить файл</button><button type="button" data-input-mode="text" aria-pressed="false">Вставить текст</button></div>
+      <div id="file-input-panel"><label class="field">Файл<input id="document-file" type="file" accept=".pdf,.docx,.eml,.txt" aria-describedby="file-help"></label><p id="file-help" class="document-help">PDF с текстом, DOCX, EML или TXT, до 2 МБ. Для PDF — до 30 страниц. Сканы и фотографии пока не распознаются.</p></div>
+      <div id="text-input-panel" hidden><label class="field">Текст письма или документа<textarea id="document-text" rows="9" maxlength="60000" placeholder="Вставьте текст. Для проверки настоящих ссылок письма лучше загрузить исходный EML-файл."></textarea></label></div>
+      <label class="field document-question">Что хотите уточнить? <span class="optional">Необязательно</span><input id="document-question" maxlength="2000" placeholder="Например, какие документы от меня хотят и куда обращаться?"></label>
+      <details class="document-profile"><summary>Учесть демо-профиль</summary><p>Реальный личный кабинет не подключён. Курс и факультет передаются только после разрешения в настройках.</p><label class="field">Вымышленный профиль<select id="document-profile"><option value="">Без профиля</option><option value="0">Иван · 1 курс, ИРТС</option><option value="1">Мария · 3 курс, ИКБ</option><option value="2">Алексей · 2 курс, ИИТ</option></select></label><button type="button" id="document-privacy-open" class="secondary">Настройки приватности</button><p id="profile-consent-status" class="document-help"></p></details>
+      <div id="external-file-consent" class="notice" hidden><p>В этой установке используется внешняя модель. Без разрешения ниже выполнятся только локальные проверки. Не разрешайте внешнюю обработку реальных персональных и конфиденциальных данных.</p><label class="document-checkbox"><input type="checkbox" id="allow-external-document">В файле и уточнении только публичные или вымышленные данные. Разрешаю отправить их внешней модели для разбора.</label></div>
+      <p class="document-help">Файл не добавляется в базу знаний и не сохраняется как обращение. Извлечённый текст обрабатывается в памяти.</p>
+      <div class="toolbar"><button type="submit" id="analyze-document">Разобрать</button><span id="document-progress" role="status" class="status"></span></div>
+    </form>
+    <section id="document-result" class="document-result" aria-live="polite" hidden></section>
+    <dialog id="document-privacy-dialog" class="document-dialog" aria-labelledby="document-privacy-title"><h2 id="document-privacy-title">Настройки приватности</h2><p>Согласие сохраняется на сервере. Его можно отозвать; общие ответы и разбор без профиля остаются доступны.</p><label class="document-checkbox"><input id="document-academic-consent" type="checkbox">Передавать курс и факультет</label><p id="document-consent-error" role="status"></p><div class="toolbar"><button id="document-privacy-save" type="button">Сохранить</button><button id="document-privacy-close" type="button" class="secondary">Закрыть</button></div></dialog>
+  </main>
+  <footer class="site-footer"><span>НейроГид — студенческий проект. Не официальный сервис РТУ МИРЭА.</span><div><a href="/privacy.html">Обработка данных</a><a href="/admin.html">Сотрудникам</a></div></footer>
+</body>
+</html>

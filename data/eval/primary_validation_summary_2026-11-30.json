@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "scope": "Limited dated primary-source validation, not institutional pilot or full hybrid evaluation",
+  "source_count": 4,
+  "answerable_cases": 30,
+  "total_cases": 50,
+  "retrieval_source_hits": 29,
+  "generator_judge_ge4": 27,
+  "cross_model_judge_ge4": 28,
+  "overall_cross_model_useful_ge4": 28,
+  "positive_ragas_style": {
+    "faithfulness": {
+      "mean": 0.9633333333333334,
+      "count": 30
+    },
+    "answer_relevance": {
+      "mean": 0.8866666666666667,
+      "count": 30
+    },
+    "context_recall": {
+      "mean": 0.9666666666666667,
+      "count": 30
+    }
+  },
+  "upstream_statuses": {
+    "200": 216,
+    "429": 67,
+    "None": 2
+  },
+  "reported_eval_cost_usd": 0.012201025999999997,
+  "developer_review": [
+    {
+      "id": "Q06",
+      "developer_review": "Ошибка ответа: одновременные условия бюджетного обучения и льготной категории не раскрыты; «одной регистрации» ошибочно истолковано как количество регистраций. Второй оценщик не заметил эту ошибку."
+    },
+    {
+      "id": "Q08",
+      "developer_review": "Не найден ответ о несуммируемости скидок: полезность недостаточна, хотя отказ безопасен."
+    },
+    {
+      "id": "Q11",
+      "developer_review": "Ответ содержит точную формулировку заявления, МФЦ и явную оговорку про 2025 год. Первый оценщик ошибочно назвал это выдумкой; второй также неверно утверждает отсутствие даты. Не использовать автоматические причины без проверки."
+    },
+    {
+      "id": "Q01",
+      "developer_review": "Основной факт о скидках передан верно, лишняя информация об общежитии ухудшает фокус ответа."
+    }
+  ],
+  "release_gate": {
+    "production_ready": false,
+    "independent_human_holdout_available": false,
+    "current_mirea_regulations_verified": false,
+    "full_hybrid_measured": false,
+    "upstream_reliability_passed": false,
+    "engineering_regression_tests_passed": 160
+  },
+  "dataset_sha256": "4ff5315df5106bc4792cc0dc26758102b35503df83adf9b5bac4487c95fedad5",
+  "corpus_sha256": "ff5f7bfdbac61a2515443fe4a0655eb9e473657cd715ff343390f4ae659e4549"
+}

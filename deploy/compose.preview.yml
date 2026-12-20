@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: neuroguide_preview
+      POSTGRES_PASSWORD: ${PREVIEW_DB_PASSWORD:?Run python -m scripts.run_preview}
+      POSTGRES_DB: neuroguide_preview
+    ports:
+      - "127.0.0.1:55438:5432"
+    mem_limit: 256m
+    volumes:
+      - preview_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U neuroguide_preview -d neuroguide_preview"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+    logging:
+      options:
+        max-size: "5m"
+        max-file: "2"
+volumes:
+  preview_pgdata:

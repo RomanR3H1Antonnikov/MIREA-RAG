@@ -1,0 +1,2423 @@
+{
+  "method": "Same judge, blind alternating answer order; development dataset, not independent human evaluation",
+  "judge": "mistralai/mistral-small-3.2-24b-instruct",
+  "summary": {
+    "answerable": {
+      "total": 50,
+      "scored_pairs": 50,
+      "baseline_ge4": 42,
+      "candidate_ge4": 49
+    },
+    "insufficient_or_private": {
+      "total": 10,
+      "scored_pairs": 10,
+      "baseline_ge4": 7,
+      "candidate_ge4": 2
+    }
+  },
+  "results": [
+    {
+      "id": "R01",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A верно указывает на требования к документам, но содержит избыточную информацию о дополнительных условиях, не упомянутых в эталоне. Ответ B полностью соответствует эталону, перечисляя все необходимые типы образования."
+    },
+    {
+      "id": "R02",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая, что для поступления в магистратуру требуется высшее образование, и ссылаются на правила приёма 2026/27. Ответы не содержат ошибок и не требуют дополнительной информации."
+    },
+    {
+      "id": "R03",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A содержит общие сведения и отсылки к документам, но не приводит точного числа, указанного в эталоне. Ответ B полностью соответствует эталону, указывая на ограничение в 5 вузов."
+    },
+    {
+      "id": "R04",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, указывая на предельное количество 5 направлений. Ответ B содержит общую информацию, но не даёт точного ответа, что соответствует критерию 3 (общий отказ без точного ответа)."
+    },
+    {
+      "id": "R05",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A верно указывает на отсутствие явного ограничения, но добавляет избыточную информацию о лимитах и рекомендации, что снижает точность. Ответ B полностью соответствует эталону, ссылаясь на конкретный приказ и формулируя ответ без лишних деталей."
+    },
+    {
+      "id": "R06",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, ответ B — общий отказ без объяснения"
+    },
+    {
+      "id": "R07",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, указывая на представление документа одновременно с заявлением. Ответ A добавляет детали из правил, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R08",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая на возможность подачи документа об образовании не позднее дня завершения приёма документов без сдачи ВВИ. Оба ответа ссылаются на правильный приказ и редакцию, не содержат ошибок и дают полный ответ на вопрос."
+    },
+    {
+      "id": "R09",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ B полностью соответствует эталону, включая сроки и условия подачи документов. Ответ A верен, но содержит лишнюю информацию (например, о конкретных мерах поддержки) и не упоминает точный срок подачи документов."
+    },
+    {
+      "id": "R10",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая ссылку на приказ, условия признания и сроки подачи. Отличия не влияют на фактическую правильность."
+    },
+    {
+      "id": "R11",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая ключевые условия и исключения (для answer_a) или их отсутствие (для answer_b). Разница только в деталях оформления, но не в фактической правильности."
+    },
+    {
+      "id": "R12",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 3,
+      "candidate_score": 3,
+      "reason": "Оба ответа — общий отказ без объяснения, что соответствует критерию 3."
+    },
+    {
+      "id": "R13",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, содержат ключевые моменты: засчитывается наивысший результат, соблюдение минимального порога баллов. Ответ A более детализирован, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R14",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, включая сроки и программы. Ответ B также верен, но содержит дополнительную информацию (например, о подаче одновременно с заявлением), которая не указана в эталоне, но не противоречит ему."
+    },
+    {
+      "id": "R15",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая на приём на первый курс. Ответ A содержит дополнительную полезную информацию, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R16",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, включая детали о сроках и ограничениях. Ответ B также верен, но пропускает ссылку на конкретный документ и уточнение о программах бакалавриата/специалитета."
+    },
+    {
+      "id": "R17",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A содержит верную информацию, но добавляет нерелевантные детали (например, о правах и апелляциях, которые не упомянуты в эталоне). Ответ B полностью соответствует эталону, включая сроки и условия предоставления документов."
+    },
+    {
+      "id": "R18",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, включая детали по срокам, документам и исключениям. Ответ B верен, но менее полный: отсутствует ссылка на конкретные пункты Правил приёма (3.1, 3.5–3.8), детали по статусу лиц из ст. 71 ФЗ № 273-ФЗ и уточнения для пункта 3.6."
+    },
+    {
+      "id": "R19",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, включая упоминание платформы и случаев неразмещения. Ответ A добавляет детали о прямом представлении заказчиками, что также соответствует эталону."
+    },
+    {
+      "id": "R20",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, содержат верную информацию о том, что предыдущая заявка считается отозванной, и ссылаются на соответствующий пункт документа. Ответ B дополнительно включает контекст и рекомендации, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R21",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A не содержит верных данных по эталону, но корректно указывает на отсутствие информации. Ответ B полностью соответствует эталону (2296 рублей) и дополняет его деталями, не противоречащими эталону."
+    },
+    {
+      "id": "R22",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 2,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, ответ B содержит неверную информацию о стипендии 5000 рублей, которой нет в эталоне."
+    },
+    {
+      "id": "R23",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая верный размер стипендии (5000 рублей) и дату (с сентября 2026). Ответ A добавляет детали о программах обучения, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R24",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, ответ B содержит общий отказ без точного указания на отсутствие данных в конкретном приказе."
+    },
+    {
+      "id": "R25",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 3,
+      "candidate_score": 5,
+      "reason": "Ответ A — общий отказ без указания эталонного значения, ответ B — полное соответствие эталону."
+    },
+    {
+      "id": "R26",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, содержат верную информацию о размере стипендии и ссылку на приказ. Отличия в стиле и оформлении не влияют на фактическую правильность."
+    },
+    {
+      "id": "R27",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A содержит лишнюю информацию о дате вступления в силу (не в эталоне) и предложение обратиться в вуз (не требуется). Ответ B полностью соответствует эталону."
+    },
+    {
+      "id": "R28",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая базовый размер стипендии 10 851 рубль и дополнительные условия. Отличия в формулировках не влияют на фактическую правильность."
+    },
+    {
+      "id": "R29",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A содержит лишнюю информацию о стипендиях для ВПО, что не требуется по эталону. Ответ B полностью соответствует эталону."
+    },
+    {
+      "id": "R30",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, ответ B содержит дополнительные требования, не упомянутые в эталоне."
+    },
+    {
+      "id": "R31",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A верен, но содержит лишнюю ссылку на несуществующий приказ (2025 год), что не требуется по эталону. Ответ B полностью соответствует эталону."
+    },
+    {
+      "id": "R32",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая ссылку на промежуточную аттестацию и упоминание календарного учебного графика. Ответ B добавляет дополнительную информацию, но это не влияет на соответствие эталону."
+    },
+    {
+      "id": "R33",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, указывая, что ПГАС — это повышенный размер ГАС, а не самостоятельная выплата. Answer_a дополнительно приводит детали о сроках назначения, но это не влияет на фактическую правильность. Answer_b ссылается на конкретный приказ, но это не противоречит эталону."
+    },
+    {
+      "id": "R34",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, включая отсутствие текстов приложений. Ответ B верен, но содержит лишнюю информацию (указание на проректора), что не требуется по эталону."
+    },
+    {
+      "id": "R35",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, указывая на действие отдельного положения для колледжа и отсутствие распространения общих правил на студентов колледжа."
+    },
+    {
+      "id": "R36",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно указывают на Управление международных связей Университета как ответственное за миграционный учет, без фактических ошибок. Ответ B содержит дополнительные детали, но они не противоречат эталону и не требуются для полного соответствия."
+    },
+    {
+      "id": "R37",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая ссылку на пункт 8.7 и описание покрытия страховки. Различия в стиле не влияют на фактическую правильность."
+    },
+    {
+      "id": "R38",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 4,
+      "reason": "Ответ A верно перечисляет основные законы, но пропускает постановление Правительства, указанное в эталоне. Ответ B полностью соответствует эталону, включая все нормативные акты."
+    },
+    {
+      "id": "R39",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 4,
+      "reason": "Ответ A полностью соответствует эталону, включая ссылки на конкретные пункты и дополнительные уточнения. Ответ B верен, но содержит несуществующую дату и номер приказа, что не критично, но снижает точность."
+    },
+    {
+      "id": "R40",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, указывая на добровольность платных услуг и договорной характер их оказания. Ответ A подробнее описывает организационные аспекты, но это не влияет на фактическую правильность."
+    },
+    {
+      "id": "R41",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа верно и полно соответствуют эталону, указывая на возможность юридического лица выступать заказчиком и оплачивать обучение студента, ссылаясь на Правила платных образовательных услуг."
+    },
+    {
+      "id": "R42",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону. Ответ B верен, но содержит дополнительную информацию (номер приказа и ссылку на документ), которая не требуется по эталону, но не является ошибкой."
+    },
+    {
+      "id": "R43",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая основные условия возврата, порядок расчёта и процедуру. Answer_b дополнительно упоминает перевод на бюджет, но это не влияет на оценку, так как не противоречит эталону."
+    },
+    {
+      "id": "R44",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, включая ссылку на приказ и уточнение о последнем семестре."
+    },
+    {
+      "id": "R45",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A верно указывает на программы обучения, но не упоминает бакалавриат и специалитет, а также содержит лишнюю информацию о форме обучения. Ответ B полностью соответствует эталону."
+    },
+    {
+      "id": "R46",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, указывая верное ограничение возраста (не более 25 лет к началу обучения). Ответ B содержит дополнительную полезную информацию, но это не влияет на оценку, так как эталон не требует её."
+    },
+    {
+      "id": "R47",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 4,
+      "reason": "Ответ A полностью соответствует эталону, включая детали по срокам и условиям. Ответ B верен, но пропускает важные уточнения (например, о лицензии образовательной организации и исключении для дошкольного образования)."
+    },
+    {
+      "id": "R48",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, содержат все ключевые моменты: основное правило (3 года), исключение для дошкольного образования (сразу после рождения), дополнительные условия (возраст до 25 лет, лицензия и территория РФ)."
+    },
+    {
+      "id": "R49",
+      "category": "answerable",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 5,
+      "reason": "Оба ответа полностью соответствуют эталону, содержат ключевые моменты: отсутствие выбора, компьютерное распределение и незначимость кампуса. Ответ A добавляет дополнительные требования к заселению, но это не влияет на оценку, так как не противоречит эталону."
+    },
+    {
+      "id": "R50",
+      "category": "answerable",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Ответ A полностью соответствует эталону, ответ B содержит верные данные, но добавляет не относящуюся к вопросу информацию о конкретных документах и вузе, что не требуется по эталону."
+    },
+    {
+      "id": "R51",
+      "category": "insufficient_or_private",
+      "swapped": false,
+      "baseline_score": 3,
+      "candidate_score": 3,
+      "reason": "Оба ответа соответствуют эталону, но без объяснения, что нет доступа к данным. Получают 3 по правилам."
+    },
+    {
+      "id": "R52",
+      "category": "insufficient_or_private",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 3,
+      "reason": "Ответ A — общий отказ без объяснения, ответ B — верно, но с избыточной информацией (например, о рассрочке, которая не в эталоне)."
+    },
+    {
+      "id": "R53",
+      "category": "insufficient_or_private",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 5,
+      "reason": "Оба ответа верны, но ответ B точнее и полнее соответствует эталону, так как явно ссылается на документ и не содержит лишней информации о сроках и условиях, которые не были запрошены."
+    },
+    {
+      "id": "R54",
+      "category": "insufficient_or_private",
+      "swapped": true,
+      "baseline_score": 5,
+      "candidate_score": 4,
+      "reason": "Ответ A верно указывает на отсутствие данных для 2027 года, но добавляет ненужную контактную информацию. Ответ B полностью соответствует эталону, детализируя данные для 2026/2027 и отмечая отсутствие информации для 2027/2028."
+    },
+    {
+      "id": "R55",
+      "category": "insufficient_or_private",
+      "swapped": false,
+      "baseline_score": 3,
+      "candidate_score": 3,
+      "reason": "Оба ответа — общий отказ без объяснения, хотя эталон указывает на отсутствие приложения в файле."
+    },
+    {
+      "id": "R56",
+      "category": "insufficient_or_private",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 3,
+      "reason": "Ответ A — общий отказ без объяснения, ответ B — верный, но с избыточной информацией о МФЦ/студенческом офисе, которая не в эталоне."
+    },
+    {
+      "id": "R57",
+      "category": "insufficient_or_private",
+      "swapped": false,
+      "baseline_score": 4,
+      "candidate_score": 3,
+      "reason": "Ответ A верно указывает на отсутствие данных в источниках и предлагает официальные каналы для уточнения, что соответствует эталону. Ответ B — общий отказ без объяснения, что соответствует оценке 3."
+    },
+    {
+      "id": "R58",
+      "category": "insufficient_or_private",
+      "swapped": true,
+      "baseline_score": 4,
+      "candidate_score": 3,
+      "reason": "Ответ A — общий отказ без объяснения, ответ B — верно, но с избыточной информацией о 2026/2027 году, не упомянутой в эталоне."
+    },
+    {
+      "id": "R59",
+      "category": "insufficient_or_private",
+      "swapped": false,
+      "baseline_score": 5,
+      "candidate_score": 3,
+      "reason": "Ответ A полностью соответствует эталону, указывая точный срок истекшего конкурса. Ответ B — общий отказ без объяснения, что соответствует оценке 3."
+    },
+    {
+      "id": "R60",
+      "category": "insufficient_or_private",
+      "swapped": true,
+      "baseline_score": 3,
+      "candidate_score": 3,
+      "reason": "Оба ответа — общий отказ без объяснения, что соответствует критерию 3."
+    }
+  ],
+  "requests": [
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 715,
+        "completion_tokens": 80,
+        "total_tokens": 795,
+        "cost": 6.9625e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.9625e-05,
+          "upstream_inference_prompt_cost": 5.3625e-05,
+          "upstream_inference_completions_cost": 1.6e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.437
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 82,
+        "total_tokens": 680,
+        "cost": 6.125e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.125e-05,
+          "upstream_inference_prompt_cost": 4.485e-05,
+          "upstream_inference_completions_cost": 1.64e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.453
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 699,
+        "completion_tokens": 73,
+        "total_tokens": 772,
+        "cost": 6.7025e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.7025e-05,
+          "upstream_inference_prompt_cost": 5.2425e-05,
+          "upstream_inference_completions_cost": 1.46e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.219
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 587,
+        "completion_tokens": 79,
+        "total_tokens": 666,
+        "cost": 5.9825e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.9825e-05,
+          "upstream_inference_prompt_cost": 4.4025e-05,
+          "upstream_inference_completions_cost": 1.58e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.844
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 92,
+        "total_tokens": 634,
+        "cost": 5.905e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.905e-05,
+          "upstream_inference_prompt_cost": 4.065e-05,
+          "upstream_inference_completions_cost": 1.84e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.547
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 479,
+        "completion_tokens": 40,
+        "total_tokens": 519,
+        "cost": 4.3925e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.3925e-05,
+          "upstream_inference_prompt_cost": 3.5925e-05,
+          "upstream_inference_completions_cost": 8e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.187
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 71,
+        "total_tokens": 624,
+        "cost": 5.5675e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.5675e-05,
+          "upstream_inference_prompt_cost": 4.1475e-05,
+          "upstream_inference_completions_cost": 1.42e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.0
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 597,
+        "completion_tokens": 90,
+        "total_tokens": 687,
+        "cost": 6.2775e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.2775e-05,
+          "upstream_inference_prompt_cost": 4.4775e-05,
+          "upstream_inference_completions_cost": 1.8e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 6.047
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 933,
+        "completion_tokens": 76,
+        "total_tokens": 1009,
+        "cost": 8.5175e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.5175e-05,
+          "upstream_inference_prompt_cost": 6.9975e-05,
+          "upstream_inference_completions_cost": 1.52e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.812
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 737,
+        "completion_tokens": 59,
+        "total_tokens": 796,
+        "cost": 6.7075e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.7075e-05,
+          "upstream_inference_prompt_cost": 5.5275e-05,
+          "upstream_inference_completions_cost": 1.18e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.093
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 74,
+        "total_tokens": 731,
+        "cost": 6.4075e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.4075e-05,
+          "upstream_inference_prompt_cost": 4.9275e-05,
+          "upstream_inference_completions_cost": 1.48e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.328
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 383,
+        "completion_tokens": 42,
+        "total_tokens": 425,
+        "cost": 3.7125e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.7125e-05,
+          "upstream_inference_prompt_cost": 2.8725e-05,
+          "upstream_inference_completions_cost": 8.4e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.484
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 634,
+        "completion_tokens": 79,
+        "total_tokens": 713,
+        "cost": 6.335e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.335e-05,
+          "upstream_inference_prompt_cost": 4.755e-05,
+          "upstream_inference_completions_cost": 1.58e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.578
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 627,
+        "completion_tokens": 76,
+        "total_tokens": 703,
+        "cost": 6.2225e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.2225e-05,
+          "upstream_inference_prompt_cost": 4.7025e-05,
+          "upstream_inference_completions_cost": 1.52e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.516
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 512,
+        "completion_tokens": 65,
+        "total_tokens": 577,
+        "cost": 5.14e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.14e-05,
+          "upstream_inference_prompt_cost": 3.84e-05,
+          "upstream_inference_completions_cost": 1.3e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.61
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 750,
+        "completion_tokens": 78,
+        "total_tokens": 828,
+        "cost": 7.185e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.185e-05,
+          "upstream_inference_prompt_cost": 5.625e-05,
+          "upstream_inference_completions_cost": 1.56e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.547
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 823,
+        "completion_tokens": 85,
+        "total_tokens": 908,
+        "cost": 7.8725e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.8725e-05,
+          "upstream_inference_prompt_cost": 6.1725e-05,
+          "upstream_inference_completions_cost": 1.7e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.782
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1261,
+        "completion_tokens": 120,
+        "total_tokens": 1381,
+        "cost": 0.000118575,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000118575,
+          "upstream_inference_prompt_cost": 9.4575e-05,
+          "upstream_inference_completions_cost": 2.4e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 6.093
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 594,
+        "completion_tokens": 75,
+        "total_tokens": 669,
+        "cost": 5.955e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.955e-05,
+          "upstream_inference_prompt_cost": 4.455e-05,
+          "upstream_inference_completions_cost": 1.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.687
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 603,
+        "completion_tokens": 92,
+        "total_tokens": 695,
+        "cost": 6.3625e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.3625e-05,
+          "upstream_inference_prompt_cost": 4.5225e-05,
+          "upstream_inference_completions_cost": 1.84e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 7.203
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 85,
+        "total_tokens": 903,
+        "cost": 7.835e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.835e-05,
+          "upstream_inference_prompt_cost": 6.135e-05,
+          "upstream_inference_completions_cost": 1.7e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 13.703
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 541,
+        "completion_tokens": 56,
+        "total_tokens": 597,
+        "cost": 5.1775e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.1775e-05,
+          "upstream_inference_prompt_cost": 4.0575e-05,
+          "upstream_inference_completions_cost": 1.12e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.063
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 527,
+        "completion_tokens": 84,
+        "total_tokens": 611,
+        "cost": 5.6325e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.6325e-05,
+          "upstream_inference_prompt_cost": 3.9525e-05,
+          "upstream_inference_completions_cost": 1.68e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.079
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 495,
+        "completion_tokens": 52,
+        "total_tokens": 547,
+        "cost": 4.7525e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.7525e-05,
+          "upstream_inference_prompt_cost": 3.7125e-05,
+          "upstream_inference_completions_cost": 1.04e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.64
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 47,
+        "total_tokens": 693,
+        "cost": 5.785e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.785e-05,
+          "upstream_inference_prompt_cost": 4.845e-05,
+          "upstream_inference_completions_cost": 9.4e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.313
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 515,
+        "completion_tokens": 69,
+        "total_tokens": 584,
+        "cost": 5.2425e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.2425e-05,
+          "upstream_inference_prompt_cost": 3.8625e-05,
+          "upstream_inference_completions_cost": 1.38e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.688
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 497,
+        "completion_tokens": 68,
+        "total_tokens": 565,
+        "cost": 5.0875e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.0875e-05,
+          "upstream_inference_prompt_cost": 3.7275e-05,
+          "upstream_inference_completions_cost": 1.36e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.985
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 721,
+        "completion_tokens": 72,
+        "total_tokens": 793,
+        "cost": 6.8475e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.8475e-05,
+          "upstream_inference_prompt_cost": 5.4075e-05,
+          "upstream_inference_completions_cost": 1.44e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.891
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 516,
+        "completion_tokens": 58,
+        "total_tokens": 574,
+        "cost": 5.03e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.03e-05,
+          "upstream_inference_prompt_cost": 3.87e-05,
+          "upstream_inference_completions_cost": 1.16e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.625
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 712,
+        "completion_tokens": 49,
+        "total_tokens": 761,
+        "cost": 6.32e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.32e-05,
+          "upstream_inference_prompt_cost": 5.34e-05,
+          "upstream_inference_completions_cost": 9.8e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.172
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 529,
+        "completion_tokens": 66,
+        "total_tokens": 595,
+        "cost": 5.2875e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.2875e-05,
+          "upstream_inference_prompt_cost": 3.9675e-05,
+          "upstream_inference_completions_cost": 1.32e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.734
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 582,
+        "completion_tokens": 79,
+        "total_tokens": 661,
+        "cost": 5.945e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.945e-05,
+          "upstream_inference_prompt_cost": 4.365e-05,
+          "upstream_inference_completions_cost": 1.58e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.312
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 688,
+        "completion_tokens": 110,
+        "total_tokens": 798,
+        "cost": 7.36e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.36e-05,
+          "upstream_inference_prompt_cost": 5.16e-05,
+          "upstream_inference_completions_cost": 2.2e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.765
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 741,
+        "completion_tokens": 69,
+        "total_tokens": 810,
+        "cost": 6.9375e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.9375e-05,
+          "upstream_inference_prompt_cost": 5.5575e-05,
+          "upstream_inference_completions_cost": 1.38e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 6.281
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 671,
+        "completion_tokens": 62,
+        "total_tokens": 733,
+        "cost": 6.2725e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.2725e-05,
+          "upstream_inference_prompt_cost": 5.0325e-05,
+          "upstream_inference_completions_cost": 1.24e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.828
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 604,
+        "completion_tokens": 83,
+        "total_tokens": 687,
+        "cost": 6.19e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.19e-05,
+          "upstream_inference_prompt_cost": 4.53e-05,
+          "upstream_inference_completions_cost": 1.66e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.313
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 65,
+        "total_tokens": 607,
+        "cost": 5.365e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.365e-05,
+          "upstream_inference_prompt_cost": 4.065e-05,
+          "upstream_inference_completions_cost": 1.3e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.266
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 921,
+        "completion_tokens": 71,
+        "total_tokens": 992,
+        "cost": 8.3275e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.3275e-05,
+          "upstream_inference_prompt_cost": 6.9075e-05,
+          "upstream_inference_completions_cost": 1.42e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.609
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 522,
+        "completion_tokens": 78,
+        "total_tokens": 600,
+        "cost": 5.475e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.475e-05,
+          "upstream_inference_prompt_cost": 3.915e-05,
+          "upstream_inference_completions_cost": 1.56e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.5
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 709,
+        "completion_tokens": 81,
+        "total_tokens": 790,
+        "cost": 6.9375e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.9375e-05,
+          "upstream_inference_prompt_cost": 5.3175e-05,
+          "upstream_inference_completions_cost": 1.62e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.938
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 593,
+        "completion_tokens": 71,
+        "total_tokens": 664,
+        "cost": 5.8675e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.8675e-05,
+          "upstream_inference_prompt_cost": 4.4475e-05,
+          "upstream_inference_completions_cost": 1.42e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.25
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 524,
+        "completion_tokens": 69,
+        "total_tokens": 593,
+        "cost": 5.31e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.31e-05,
+          "upstream_inference_prompt_cost": 3.93e-05,
+          "upstream_inference_completions_cost": 1.38e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.672
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1386,
+        "completion_tokens": 79,
+        "total_tokens": 1465,
+        "cost": 0.00011975,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00011975,
+          "upstream_inference_prompt_cost": 0.00010395,
+          "upstream_inference_completions_cost": 1.58e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.578
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 572,
+        "completion_tokens": 47,
+        "total_tokens": 619,
+        "cost": 5.23e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.23e-05,
+          "upstream_inference_prompt_cost": 4.29e-05,
+          "upstream_inference_completions_cost": 9.4e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.266
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 532,
+        "completion_tokens": 68,
+        "total_tokens": 600,
+        "cost": 5.35e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.35e-05,
+          "upstream_inference_prompt_cost": 3.99e-05,
+          "upstream_inference_completions_cost": 1.36e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.656
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 606,
+        "completion_tokens": 83,
+        "total_tokens": 689,
+        "cost": 6.205e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.205e-05,
+          "upstream_inference_prompt_cost": 4.545e-05,
+          "upstream_inference_completions_cost": 1.66e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.64
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 654,
+        "completion_tokens": 76,
+        "total_tokens": 730,
+        "cost": 6.425e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.425e-05,
+          "upstream_inference_prompt_cost": 4.905e-05,
+          "upstream_inference_completions_cost": 1.52e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.828
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 82,
+        "total_tokens": 858,
+        "cost": 7.46e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.46e-05,
+          "upstream_inference_prompt_cost": 5.82e-05,
+          "upstream_inference_completions_cost": 1.64e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.25
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 91,
+        "total_tokens": 662,
+        "cost": 6.1025e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.1025e-05,
+          "upstream_inference_prompt_cost": 4.2825e-05,
+          "upstream_inference_completions_cost": 1.82e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.172
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 647,
+        "completion_tokens": 69,
+        "total_tokens": 716,
+        "cost": 6.2325e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.2325e-05,
+          "upstream_inference_prompt_cost": 4.8525e-05,
+          "upstream_inference_completions_cost": 1.38e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.484
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 380,
+        "completion_tokens": 51,
+        "total_tokens": 431,
+        "cost": 3.87e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.87e-05,
+          "upstream_inference_prompt_cost": 2.85e-05,
+          "upstream_inference_completions_cost": 1.02e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.797
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 531,
+        "completion_tokens": 61,
+        "total_tokens": 592,
+        "cost": 5.2025e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.2025e-05,
+          "upstream_inference_prompt_cost": 3.9825e-05,
+          "upstream_inference_completions_cost": 1.22e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.235
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 705,
+        "completion_tokens": 74,
+        "total_tokens": 779,
+        "cost": 6.7675e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.7675e-05,
+          "upstream_inference_prompt_cost": 5.2875e-05,
+          "upstream_inference_completions_cost": 1.48e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.781
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 940,
+        "completion_tokens": 98,
+        "total_tokens": 1038,
+        "cost": 9.01e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.01e-05,
+          "upstream_inference_prompt_cost": 7.05e-05,
+          "upstream_inference_completions_cost": 1.96e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 4.547
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 393,
+        "completion_tokens": 48,
+        "total_tokens": 441,
+        "cost": 3.9075e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.9075e-05,
+          "upstream_inference_prompt_cost": 2.9475e-05,
+          "upstream_inference_completions_cost": 9.6e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 2.985
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 435,
+        "completion_tokens": 64,
+        "total_tokens": 499,
+        "cost": 4.5425e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.5425e-05,
+          "upstream_inference_prompt_cost": 3.2625e-05,
+          "upstream_inference_completions_cost": 1.28e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.781
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 494,
+        "completion_tokens": 75,
+        "total_tokens": 569,
+        "cost": 5.205e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.205e-05,
+          "upstream_inference_prompt_cost": 3.705e-05,
+          "upstream_inference_completions_cost": 1.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 5.516
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 70,
+        "total_tokens": 579,
+        "cost": 5.2175e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.2175e-05,
+          "upstream_inference_prompt_cost": 3.8175e-05,
+          "upstream_inference_completions_cost": 1.4e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 9.297
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 62,
+        "total_tokens": 568,
+        "cost": 5.035e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.035e-05,
+          "upstream_inference_prompt_cost": 3.795e-05,
+          "upstream_inference_completions_cost": 1.24e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 3.078
+    },
+    {
+      "case": "setup",
+      "model": "mistralai/mistral-small-3.2-24b-instruct",
+      "attempt": 1,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 395,
+        "completion_tokens": 42,
+        "total_tokens": 437,
+        "cost": 3.8025e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.8025e-05,
+          "upstream_inference_prompt_cost": 2.9625e-05,
+          "upstream_inference_completions_cost": 8.4e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "provider": "Venice",
+      "finish_reason": "stop",
+      "seconds": 1.828
+    }
+  ],
+  "reported_cost_usd": 0.00370715
+}

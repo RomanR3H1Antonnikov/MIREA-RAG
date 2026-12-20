@@ -1,0 +1,50 @@
+[
+  {
+    "id": "admission-2026",
+    "file": "data/verified/original_pdf/admission-2026.pdf",
+    "sha256": "4f2817c65e9d7e3dfabae1e9da0915d8a5348501fe7f66923b8625e91afd111e",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/document/Pravila-priyema-BSM-May-2026.pdf"
+  },
+  {
+    "id": "student-rules-2026",
+    "file": "data/verified/original_pdf/student-rules-2026.pdf",
+    "sha256": "7812f619b6736fbaaea8c4923a4ed75b2721be61a5f2a24625e7edcaebbb7d3f",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/document/Polozhenie_PVR-obuchayushchikhsya_2026_itog.pdf"
+  },
+  {
+    "id": "scholarship-policy-2025",
+    "file": "data/verified/original_pdf/scholarship-policy-2025.pdf",
+    "sha256": "8dbde880344050b813eb81871a5d72e78396e0dca39e6b96ea67eeba900b69e0",
+    "url": "https://stavropol.mirea.ru/images/doki/stepend/Polozhenie-o-stipendialnom-obespechenii-obuchayushchikhsya2.pdf"
+  },
+  {
+    "id": "scholarship-amounts-2026",
+    "file": "data/verified/original_pdf/scholarship-amounts-2026.pdf",
+    "sha256": "f7a4cf11517b1a3edb5e19ee0b9fb5a1ec339d563be1e0c319a10efc48c55be3",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/grants/Prikaz-tipovoy-o-razmerakh-stipendiy-na-2026_2027-uchebnyy-god.pdf"
+  },
+  {
+    "id": "pgas-2026",
+    "file": "data/verified/original_pdf/pgas-2026.pdf",
+    "sha256": "5be9ba374889d2579d66721d14378f15e73523dad773b374d2bc271f5bb3d11b",
+    "url": "https://stavropol.mirea.ru/images/doki/stepend/poryadok_naznachenia_povishenaya_osobie_zaslugi_2026.pdf"
+  },
+  {
+    "id": "paid-services-2022",
+    "file": "data/verified/original_pdf/paid-services-2022.pdf",
+    "sha256": "f2cb1c25638a258f8243433a7d742b2a5338115e68b2e864e20dbe381d235a60",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/paid_edu/PRAVILA_okazaniya_platnykh_uslug_22_23_1_.pdf"
+  },
+  {
+    "id": "installment-moscow-2023",
+    "file": "data/verified/original_pdf/installment-moscow-2023.pdf",
+    "sha256": "dc5e710e42740546ad3f37d447f0415046e885d6b0bc6867b8c81c4600c5e6e5",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/paid_edu/Polozhenie-rassrochka-SPO.pdf"
+  },
+  {
+    "id": "pgas-amendment-2026",
+    "file": "data/verified/original_pdf/pgas-amendment-2026.pdf",
+    "sha256": "2b5521c7e8df8225e6d24fc8cdcbb106998e11a6ae39cfcee41c84f251e04bc8",
+    "url": "https://stavropol.mirea.ru/wp-content/docs/sveden/grants/Prikaz-tipovoy-_1_.pdf"
+  }
+]

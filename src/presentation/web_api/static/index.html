@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Студенческая справочная — НейроГид</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="chat.js?v=4" defer></script>
+  <script src="home.js?v=3" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="НейроГид — главная">НейроГид<span class="brand-tag">Справочная студента</span></a>
+    <nav aria-label="Основная навигация">
+      <a href="/" aria-current="page">Справочная</a>
+      <a href="/documents.html">Разбор документа</a>
+      <a href="/tickets.html">Мои обращения</a>
+      <a href="/lcs.html">Демо-профиль</a>
+    </nav>
+  </header>
+
+  <main class="home-content">
+    <div class="page-heading">
+      <p class="breadcrumb">Для студентов РТУ МИРЭА</p>
+      <h1>Студенческая справочная</h1>
+      <p class="lead">Вопросы об учёбе и повседневной жизни в университете.</p>
+    </div>
+
+    <div class="workspace">
+      <aside class="intro" aria-label="Темы вопросов">
+        <h2 class="section-label">Темы</h2>
+        <div class="topic-list">
+          <button data-question="Как получить место в общежитии?" aria-pressed="false"><strong>Общежитие</strong><small>Заселение и проживание</small></button>
+          <button data-question="Какие стипендии доступны первокурснику?" aria-pressed="false"><strong>Стипендии</strong><small>Условия и оформление</small></button>
+          <button data-question="Как оплатить обучение?" aria-pressed="false"><strong>Оплата обучения</strong><small>Платежи и договор</small></button>
+          <button data-question="Как получить справку об обучении?" aria-pressed="false"><strong>Справки и документы</strong><small>Куда обращаться</small></button>
+        </div>
+        <div class="sidebar-help">
+          <h2>Получили письмо или приказ?</h2>
+          <p>Можно загрузить документ и проверить его содержание и подозрительные признаки.</p>
+          <a href="/documents.html">Разобрать документ</a>
+        </div>
+        <div class="sidebar-help">
+          <h2>Нужен ответ сотрудника?</h2>
+          <p>Оставьте вопрос в разделе обращений. Там же можно посмотреть его статус.</p>
+          <a href="/tickets.html">Написать обращение</a>
+        </div>
+      </aside>
+
+      <section class="question-workspace" aria-label="Вопрос справочной">
+        <div id="chat-root"></div>
+        <div class="answer-note">
+          <h2>О работе справочной</h2>
+          <p>Ответы составляются по базе документов. Если в ответе есть ссылки, откройте источник и проверьте нужный пункт. Индивидуальные ситуации можно обсудить с сотрудником через <a href="/tickets.html">обращение</a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>НейроГид — студенческий проект. Не официальный сервис РТУ МИРЭА.</span>
+    <div><a href="/privacy.html">Обработка данных</a><a href="/admin.html">Сотрудникам</a></div>
+  </footer>
+</body>
+</html>
