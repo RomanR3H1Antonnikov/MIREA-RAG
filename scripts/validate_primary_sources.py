@@ -2,6 +2,7 @@
 import asyncio,hashlib,json,os,subprocess,sys,time,uuid
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from scripts.db_access import PG_EXEC
 import httpx
 from dotenv import dotenv_values
 CORPUS=Path('data/verified/primary_excerpt_corpus_2026-11-30.json')
@@ -72,7 +73,7 @@ async def run(url):
  finally:await llm.aclose();await engine.dispose()
 def main():
  if OUT.exists():raise SystemExit('Results already exist; refusing overwrite')
- c=json.loads(Path('.local/preview.json').read_text());db='neuroguide_test_primary_'+uuid.uuid4().hex[:8];base=['docker','exec','neuroguide-preview-postgres-1']
+ c=json.loads(Path('.local/preview.json').read_text());db='neuroguide_test_primary_'+uuid.uuid4().hex[:8];base=['docker','exec','neuroguide-preview-postgres-1',*PG_EXEC]
  subprocess.run(base+['createdb','-U','neuroguide_preview',db],check=True)
  try:
   url='postgresql+asyncpg://neuroguide_preview:'+c['database_password']+'@127.0.0.1:55438/'+db;os.environ.update(DATABASE_URL=url,EMBEDDING_DIM='1024');asyncio.run(run(url))

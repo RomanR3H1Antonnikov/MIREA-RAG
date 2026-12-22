@@ -1,4 +1,7 @@
 import asyncio
+import secrets
+
+KEYS = {role: secrets.token_urlsafe(32) for role in ("admin", "editor")}
 from contextlib import asynccontextmanager
 
 import pytest
@@ -31,12 +34,12 @@ def product_app(tmp_path):
             yield db
 
     settings = WebSettings(_env_file=None, mode="offline", secure_cookies=False, rate_per_minute=120,
-        admin_token=SecretStr("test-admin-key"), editor_token=SecretStr("test-editor-key"))
+        admin_token=SecretStr(KEYS["admin"]), editor_token=SecretStr(KEYS["editor"]))
     return create_app(settings, ProductRepository(sessions))
 
 
 def auth(role="admin"):
-    return {"Authorization": f"Bearer test-{role}-key"}
+    return {"Authorization": f"Bearer {KEYS[role]}"}
 
 
 def draft(**extra):

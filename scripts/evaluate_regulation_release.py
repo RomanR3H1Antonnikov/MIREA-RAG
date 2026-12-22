@@ -3,6 +3,7 @@ import asyncio,contextvars,hashlib,json,os,subprocess,sys,time,uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from scripts.db_access import PG_EXEC
 import httpx
 from dotenv import dotenv_values
 from src.domain.errors import GenerationBillingUnavailable, GenerationLimitReached
@@ -127,7 +128,7 @@ def main():
  GENERATOR=args.generator;JUDGE=args.judge;RERANK=args.rerank
  OUT=Path(args.output);CONCURRENCY=args.concurrency;UPSTREAM_CONCURRENCY=min(4,CONCURRENCY+1)
  if OUT.exists():raise SystemExit('Refusing overwrite')
- c=json.loads(Path('.local/preview.json').read_text());db='neuroguide_test_regulations_'+uuid.uuid4().hex[:8];cmd=['docker','exec','neuroguide-preview-postgres-1'];subprocess.run(cmd+['createdb','-U','neuroguide_preview',db],check=True)
+ c=json.loads(Path('.local/preview.json').read_text());db='neuroguide_test_regulations_'+uuid.uuid4().hex[:8];cmd=['docker','exec','neuroguide-preview-postgres-1',*PG_EXEC];subprocess.run(cmd+['createdb','-U','neuroguide_preview',db],check=True)
  try:
   url='postgresql+asyncpg://neuroguide_preview:'+c['database_password']+'@127.0.0.1:55438/'+db;os.environ.update(DATABASE_URL=url,EMBEDDING_DIM='1024');asyncio.run(run(url))
  finally:subprocess.run(cmd+['dropdb','-U','neuroguide_preview',db],check=True)

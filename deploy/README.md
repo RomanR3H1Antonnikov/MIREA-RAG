@@ -14,15 +14,16 @@ Rate limiting в приложении процессный; несколько w
 
 ## Порядок установки
 
-1. Отдельный непривилегированный пользователь, clone проекта, virtualenv.
-2. `pip install -e '.[embeddings]'`; `cp .env.example .env`; собственные DB password и staff keys,
-   local endpoint/model. `chmod 600 .env`. Ключи никогда не коммитить.
-3. `docker compose up -d postgres`; дождаться healthy; `alembic upgrade head`.
-4. Запустить на loopback: `python -m scripts.run_web --host 127.0.0.1`.
-5. HTTPS proxy по `nginx.conf.example`, cookie Secure=true. Разрешать proxy headers только
-   от своего локального proxy, не доверять X-Forwarded-For из интернета.
-6. Зарегистрировать/проверить источники и опубликовать. Импорт не является проверкой фактов.
-7. Снять RSS, TTFT и p50/p95 при 1/3 одновременных запросах до подключения аудитории.
+Для локальной демонстрации выполните `python -m scripts.run_preview`. Секреты генерируются автоматически. Сохраните каталог `.local` в профиле владельца стенда и не пересылайте его. Обновление сохраняет прежний пароль тома и добавляет отдельный пароль приложения. Старый файл preview-access.txt после проверки ключей удалите из своих копий. Для нескольких рабочих папок используйте один комплект секретов на один том.
+
+### Выделенная БД на сервере
+
+1. Выделите для проекта отдельный экземпляр PostgreSQL. Скрипт ограничивает права PUBLIC в целевой БД. Установите зависимости. Выделите отдельного пользователя ОС для API без доступа к Docker, дампам, каталогу .local и файлу .env.admin.
+2. От имени оператора создайте `.env.admin` по образцу `.env.admin.example` с правами 600. Для существующего тома используйте действующие имя, базу и пароль владельца. Смена файла сама по себе пароль БД не меняет.
+3. Подготовьте `.env` по образцу `.env.example`. Задайте DATABASE_URL в формате `postgresql+asyncpg://neuroguide_app:APP_PASSWORD@127.0.0.1:5432/mirea_rag`. Укажите свою БД, если имя изменено. Для каждого нового секрета отдельно запускайте `python -c "import secrets; print(secrets.token_urlsafe(32))"`. Пароли владельца и приложения, ключи редактора и администратора должны отличаться. Пустой ключ отключает соответствующий доступ. Ограничьте чтение файла оператором и сервисом. Удалите прежний POSTGRES_PASSWORD из окружения приложения.
+4. После резервного копирования остановите API и бота. Оператор запускает `docker compose --env-file .env.admin up -d --wait postgres`, затем `python -m scripts.db_access`. Команда применяет Alembic от владельца и настраивает neuroguide_app. Для старого тома нужен пароль владельца с SCRAM. До переключения правил смените слабый пароль интерактивно через psql и обновите .env.admin.
+5. Из окружения приложения запустите `python -m scripts.verify_access`. Проверка выполняет рабочие операции с откатом. У роли есть доступ к данным, добавление версий и событий аудита. Изменять схему, прежние версии, журнал и таблицу Alembic она не может. При добавлении таблиц укажите необходимые права в scripts/db_access.py.
+6. Запустите API на loopback через `python -m scripts.run_web --host 127.0.0.1`. Настройте TLS, доверенный proxy и Secure cookies. Проверьте публикацию и поиск по документам.
 
 `GET /api/health` проверяет процесс. `/api/ready` проверяет схему БД и наличие
 настроенного клиента generation, но **не** прогревает и не проверяет доступность самой модели.
@@ -42,6 +43,7 @@ Systemd web-логи ротируются существующим `mirea-web.lo
 
 ```sh
 python -m scripts.maintenance
+# Отдельно под учётной записью оператора с доступом к Docker и .env.admin
 python -m scripts.backup --directory .backups --keep 7
 ```
 
@@ -52,11 +54,11 @@ Backup script хранит не более семи собственных dump-
 
 ## Восстановление на чистой машине
 
-1. Clone той же версии, зависимости, защищённый `.env`, пустой Postgres с pgvector.
+1. Clone той же версии, зависимости, защищённые `.env` и `.env.admin`, пустой Postgres с pgvector.
 2. Остановить API/Telegram на время restore. Проверить backup через `pg_restore --list`.
-3. Передать dump в `docker compose exec -T postgres pg_restore --no-owner --exit-on-error
-   --username <db-user> --dbname <empty-db>` через stdin. Пароль не передавать в аргументах.
-4. `alembic upgrade head`; проверить health/ready, источники, тестовый запрос и очередь обращений.
+3. Оператор восстанавливает дамп в пустую БД через stdin. На Linux используйте
+   `docker compose --env-file .env.admin exec -T postgres sh -ec 'export PGPASSWORD="$POSTGRES_PASSWORD"; exec pg_restore --no-owner --no-acl --exit-on-error -U "$POSTGRES_USER" -d "$POSTGRES_DB"' < backup.dump`.
+4. Выполните `python -m scripts.db_access`, затем `python -m scripts.verify_access`. Проверьте health/ready, источники, тестовый запрос и очередь обращений.
 5. Проверить согласия и доступы; только потом открыть аудитории.
 
 Не применять `--clean` и не стирать существующую БД без отдельного backup и явного решения.

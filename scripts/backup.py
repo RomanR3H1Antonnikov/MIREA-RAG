@@ -3,8 +3,8 @@ import argparse
 from datetime import datetime, timezone
 from pathlib import Path
 import subprocess
-from sqlalchemy.engine import make_url
-from src.infrastructure.storage.postgres.settings import PostgresSettings
+from scripts.db_access import PG_EXEC
+
 
 
 def main():
@@ -16,13 +16,14 @@ def main():
         raise ValueError('--keep must be positive')
     directory = Path(args.directory).resolve()
     directory.mkdir(parents=True, exist_ok=True)
-    url = make_url(PostgresSettings().database_url)
+    directory.chmod(0o700)
     target = directory / ('neuroguide-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S') + '.dump')
     partial = target.with_suffix('.partial')
     try:
-        with partial.open('wb') as output:
-            subprocess.run(['docker', 'compose', 'exec', '-T', 'postgres', 'pg_dump', '--format=custom',
-                '--username', url.username or 'mirea_rag', '--dbname', url.database or 'mirea_rag'],
+        with partial.open('xb') as output:
+            partial.chmod(0o600)
+            subprocess.run(['docker', 'compose', '--env-file', '.env.admin', 'exec', '-T', 'postgres', *PG_EXEC,
+                'sh', '-ec', 'exec pg_dump -Fc --no-acl -U "$POSTGRES_USER" -d "$POSTGRES_DB"'],
                 stdout=output, check=True)
         partial.replace(target)
     except Exception:

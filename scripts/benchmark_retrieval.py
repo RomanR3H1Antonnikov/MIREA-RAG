@@ -2,6 +2,7 @@
 import asyncio,json,os,subprocess,sys,hashlib
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from scripts.db_access import PG_EXEC
 SOURCES={
  'grant':'УЧЕБНЫЙ ПРИМЕР. Учебная выплата. Заявление на учебную выплату принимают от студентов первого курса до 10 декабря в учебном офисе. Размер выплаты не указан.',
  'dorm':'УЧЕБНЫЙ ПРИМЕР. Общежитие предоставляется иногородним студентам. Заявление на общежитие подают в жилищную комиссию.',
@@ -58,7 +59,7 @@ async def evaluate(url,output):
 def main():
  import uuid
  config=json.loads(Path('.local/preview.json').read_text());db='neuroguide_test_retrieval_'+uuid.uuid4().hex[:8]
- command=['docker','exec','neuroguide-preview-postgres-1']
+ command=['docker','exec','neuroguide-preview-postgres-1',*PG_EXEC]
  subprocess.run(command+['createdb','-U','neuroguide_preview',db],check=True)
  try:
   url='postgresql+asyncpg://neuroguide_preview:'+config['database_password']+'@127.0.0.1:55438/'+db

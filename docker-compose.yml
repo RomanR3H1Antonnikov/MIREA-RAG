@@ -1,10 +1,11 @@
 services:
   postgres:
     image: pgvector/pgvector:pg16
+    command: ["postgres", "-c", "hba_file=/etc/neuroguide-hba.conf", "-c", "password_encryption=scram-sha-256"]
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-mirea_rag}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Use --env-file .env.admin}
       POSTGRES_DB: ${POSTGRES_DB:-mirea_rag}
     ports:
       - "127.0.0.1:5432:5432"
@@ -15,6 +16,7 @@ services:
         max-size: "10m"
         max-file: "3"
     volumes:
+      - ./deploy/pg_hba.conf:/etc/neuroguide-hba.conf:ro
       - pgdata:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mirea_rag}"]

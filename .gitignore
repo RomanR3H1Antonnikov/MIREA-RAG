@@ -3,6 +3,9 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+!.env.admin.example
 *.egg-info/
 dist/
 build/

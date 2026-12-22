@@ -22,6 +22,7 @@ def main():
     model_id = 'deepseek/deepseek-v4-flash' if args.regulations else ('mistralai/mistral-small-3.2-24b-instruct' if args.primary_sources else 'qwen/qwen3.5-9b')
     upstream_limit = 40 if args.regulations else 20
     from dotenv import dotenv_values
+    from scripts.db_access import PG_EXEC, preview_url
     from scripts.run_preview import prepare_config
     config = prepare_config(ROOT / '.local')
     key = dotenv_values(ROOT / '.local/openrouter.env').get('OPENROUTER_API_KEY')
@@ -62,18 +63,17 @@ def main():
         if float(model['pricing']['prompt']) > 0.0000001 or float(model['pricing']['completion']) > 0.00000025:
             raise SystemExit('Model exceeds demo price ceilings')
     db = 'neuroguide_regulation_preview' if args.regulations else ('neuroguide_primary_preview' if args.primary_sources else 'neuroguide_openrouter_demo')
-    check = subprocess.run(['docker', 'exec', 'neuroguide-preview-postgres-1', 'psql', '-U',
+    check = subprocess.run(['docker', 'exec', 'neuroguide-preview-postgres-1', *PG_EXEC, 'psql', '-U',
         'neuroguide_preview', '-d', 'postgres', '-tAc', "SELECT 1 FROM pg_database WHERE datname='"+db+"'"],
         capture_output=True, text=True, check=True)
     if check.stdout.strip() != '1':
-        subprocess.run(['docker','exec','neuroguide-preview-postgres-1','createdb','-U','neuroguide_preview',db],check=True)
-    os.environ.update(DATABASE_URL='postgresql+asyncpg://neuroguide_preview:'+config['database_password']+
-        '@127.0.0.1:55438/'+db, EMBEDDING_DIM='1024', NEUROGUIDE_MODE='prototype',
+        subprocess.run(['docker','exec','neuroguide-preview-postgres-1',*PG_EXEC,'createdb','-U','neuroguide_preview',db],check=True)
+    os.environ.update(DATABASE_URL=preview_url(config, db), EMBEDDING_DIM='1024', NEUROGUIDE_MODE='prototype',
         NEUROGUIDE_PROTOTYPE_PROVIDER='openrouter', OPENROUTER_API_KEY=key,
         OPENROUTER_MODEL=model_id, NEUROGUIDE_SECURE_COOKIES='false',
         NEUROGUIDE_PROTOTYPE_RERANK='true' if args.regulations else 'false',
         NEUROGUIDE_ADMIN_TOKEN=config['admin_token'], NEUROGUIDE_EDITOR_TOKEN=config['editor_token'])
-    subprocess.run([sys.executable,'-m','alembic','upgrade','head'],check=True)
+    del config, env
 
     async def seed():
         from sqlalchemy import text

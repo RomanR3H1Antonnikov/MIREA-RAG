@@ -5,19 +5,24 @@ import os
 from pathlib import Path
 import secrets
 import subprocess
-import sys
 
 
 def prepare_config(directory):
-    directory.mkdir(parents=True, exist_ok=True)
+    from scripts.db_access import check_secret
+    directory.mkdir(parents=True, exist_ok=True, mode=0o700)
     path = directory / 'preview.json'
-    if path.exists():
-        return json.loads(path.read_text(encoding='utf-8'))
-    config = {name: secrets.token_urlsafe(32) for name in ('database_password', 'admin_token', 'editor_token')}
-    with path.open('x', encoding='utf-8') as handle:
+    config = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    names = ('database_password', 'app_password', 'admin_token', 'editor_token')
+    for name in names:
+        if name not in config:
+            config[name] = secrets.token_urlsafe(32)
+        check_secret(config[name])
+    if len({config[k] for k in names}) != len(names):
+        raise ValueError("Preview credentials must be distinct")
+    import tempfile
+    with tempfile.NamedTemporaryFile(mode='w', dir=directory, delete=False) as handle:
         json.dump(config, handle)
-    try: path.chmod(0o600)
-    except OSError: pass
+    os.replace(handle.name, path)
     return config
 
 
@@ -32,7 +37,6 @@ def main():
     directory = root / '.local'
     config = prepare_config(directory)
     env = {**os.environ, 'PREVIEW_DB_PASSWORD': config['database_password'],
-        'DATABASE_URL': 'postgresql+asyncpg://neuroguide_preview:' + config['database_password'] + '@127.0.0.1:55438/neuroguide_preview',
         'EMBEDDING_DIM': '1024', 'NEUROGUIDE_MODE': 'offline', 'NEUROGUIDE_SECURE_COOKIES': 'false',
         'NEUROGUIDE_ADMIN_TOKEN': config['admin_token'], 'NEUROGUIDE_EDITOR_TOKEN': config['editor_token']}
     compose = [
@@ -43,16 +47,16 @@ def main():
     subprocess.run([*compose, *action], cwd=root, env=env, check=True)
     if args.stop:
         return
-    subprocess.run([sys.executable, '-m', 'alembic', 'upgrade', 'head'], cwd=root, env=env, check=True)
-    (directory / 'preview-access.txt').write_text(
-        f'Local preview: http://127.0.0.1:{args.port}/\nStaff page: http://127.0.0.1:{args.port}/admin.html\n'
-        + 'Admin key: ' + config['admin_token'] + '\nEditor key: ' + config['editor_token'] + '\n', encoding='utf-8')
+    from scripts.db_access import preview_url
+    env.pop('PREVIEW_DB_PASSWORD')
+    env['DATABASE_URL'] = preview_url(config, 'neuroguide_preview')
+    del config
     # Set environment before importing the app/settings modules.
     os.environ.update(env)
     os.chdir(root)
     import uvicorn
     print(f'Local preview: http://127.0.0.1:{args.port}/ (generation disabled)', flush=True)
-    print('Staff keys are in .local/preview-access.txt; never commit or share that file.', flush=True)
+    print('Staff keys are in .local/preview.json; never commit or share that file.', flush=True)
     uvicorn.run('src.presentation.web_api.app:app', host='127.0.0.1', port=args.port, access_log=False)
 
 
